@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tyler Lindenmuth</title>
-<meta name="description" content="Site description goes here.">
+<meta name="description" content="Professional portfolio of Tyler Lindenmuth, a Computer Science student at the University of Central Florida.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -137,8 +137,7 @@
   <section id="resume" tabindex="-1" hidden>
     <p class="crumb">Professional Materials</p>
     <h2>Resume</h2>
-    <p class="lede">Resume description</p>
-    <object class="pdf" data="pdfs/resume.pdf" type="application/pdf" aria-label="Resume PDF">
+    <object class="pdf single" data="pdfs/resume.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Resume PDF">
       <p>Your browser can't show this PDF here.</p>
     </object>
     <a class="btn" href="pdfs/resume.pdf" download>Download resume</a>
@@ -147,8 +146,7 @@
   <section id="cover-letter" tabindex="-1" hidden>
     <p class="crumb">Professional Materials</p>
     <h2>Cover Letter</h2>
-    <p class="lede">Cover letter description</p>
-    <object class="pdf" data="pdfs/cover-letter.pdf" type="application/pdf" aria-label="Cover letter PDF">
+    <object class="pdf single" data="pdfs/cover-letter.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Cover letter PDF">
       <p>Your browser can't show this PDF here.</p>
     </object>
     <a class="btn" href="pdfs/cover-letter.pdf" download>Download cover letter</a>
@@ -157,18 +155,18 @@
   <section id="mini-interview" tabindex="-1" hidden>
     <p class="crumb">Professional Materials</p>
     <h2>Mini Interview</h2>
-    <p class="lede">Mini interview description</p>
-    <object class="pdf" data="pdfs/mini-interview.pdf" type="application/pdf" aria-label="Mini interview PDF">
-      <p>Your browser can't show this PDF here.</p>
-    </object>
-    <a class="btn" href="pdfs/mini-interview.pdf" download>Download mini interview</a>
+    <p class="lede">This is a short interview I recorded where I introduce myself and then answer 2 questions. The first part covers how I would react to conflict, and the second half details a long-term project I have been a part of.</p>
+    <video class="video-portrait" controls playsinline preload="metadata" poster="videos/mini-interview-poster.jpg">
+      <source src="videos/mini-interview.mp4" type="video/mp4">
+      <p>Your browser can't play this video. <a href="videos/mini-interview.mp4">Download it instead.</a></p>
+    </video>
   </section>
 
   <section id="writing-instructions" tabindex="-1" hidden>
     <p class="crumb">Writing Sample</p>
     <h2>Instructions</h2>
-    <p class="lede">Writing sample instructions description</p>
-    <object class="pdf" data="pdfs/writing-instructions.pdf" type="application/pdf" aria-label="Writing sample instructions PDF">
+    <p class="lede">For this assignment, I was tasked with writing instructions in a professional manner. I chose to instruct readers on how to cook Beef Bulgogi, a staple Korean dish. My instructions detail the necessary cookware, ingredients, and steps for preparing the meal.</p>
+    <object class="pdf" data="pdfs/writing-instructions.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Writing sample instructions PDF">
       <p>Your browser can't show this PDF here.</p>
     </object>
     <a class="btn" href="pdfs/writing-instructions.pdf" download>Download instructions</a>
@@ -177,8 +175,8 @@
   <section id="writing-proposal" tabindex="-1" hidden>
     <p class="crumb">Writing Sample</p>
     <h2>Proposal</h2>
-    <p class="lede">Writing sample proposal description</p>
-    <object class="pdf" data="pdfs/writing-proposal.pdf" type="application/pdf" aria-label="Writing sample proposal PDF">
+    <p class="lede">For this assignment, I was tasked with writing a professional proposal for a hypothetical project. The hypothetical project I chose was based on how well AI can write unit tests for C++ code. The assignment required me to provide a background, methodology, and detail costs for the research project.</p>
+    <object class="pdf" data="pdfs/writing-proposal.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Writing sample proposal PDF">
       <p>Your browser can't show this PDF here.</p>
     </object>
     <a class="btn" href="pdfs/writing-proposal.pdf" download>Download proposal</a>
@@ -193,7 +191,10 @@
 
 </main>
 
-<footer class="wrap">© <span id="yr">2026</span> Tyler Lindenmuth</footer>
+<footer class="wrap">
+  <p>© <span id="yr">2026</span> Tyler Lindenmuth</p>
+  <p class="credits">Git logo by <a href="https://git-scm.com/community/logos">Jason Long</a>, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Copyright © 2025 JetBrains s.r.o. JetBrains and the JetBrains logo are trademarks of <a href="https://www.jetbrains.com/">JetBrains s.r.o.</a> Visual Studio Code and the Visual Studio Code icon are trademarks of Microsoft Corporation. Java is a registered trademark of Oracle and/or its affiliates. All other logos are trademarks of their respective owners and are shown only to indicate tools I use. They do not imply endorsement.</p>
+</footer>
 
 <script src="script.js"></script>
 </body>
